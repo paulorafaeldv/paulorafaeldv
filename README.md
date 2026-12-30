@@ -1,7 +1,7 @@
 # Olá, eu sou Paulo Rafael 👋
 
 ### Sobre mim
-Estudante de Análise e Desenvolvimento de Sistemas e Analista de Suporte. Atualmente, estou mergulhando em **Análise de Dados, Data Science e Automação de Processos** para transformar dados operacionais em decisões práticas e eliminar tarefas repetitivas. 
+Graduado em Análise e Desenvolvimento de Sistemas e Analista de Suporte. Atualmente, estou mergulhando em **Análise de Dados, Data Science e Automação de Processos** para transformar dados operacionais em decisões práticas e eliminar tarefas repetitivas. 
 
 Gosto da interseção entre tecnologia, banco de dados e gestão de projetos — tirando ideias do papel para resolver problemas reais de negócio.
 
